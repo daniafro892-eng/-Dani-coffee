@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="'ዳ Dani Coffee – Premium Rooftop Garden Café & Live Music | Digital Menu Experience" />
+  <meta name="theme-color" content="#2a1a0a" />
+  <title>'ዳ Dani Coffee | Digital Menu Experience</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════ -->
+  <header class="hero" id="top">
+    <!-- Slideshow layers: bg-live → bg-rooftop → bg-lounge -->
+    <div class="hero-slide active" aria-hidden="true"></div>
+    <div class="hero-slide"        aria-hidden="true"></div>
+    <div class="hero-slide"        aria-hidden="true"></div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <!-- Logo mark -->
+      <div class="logo-wrap">
+        <div class="logo-icon" aria-hidden="true">♪</div>
+        <div class="logo-ring" aria-hidden="true"></div>
+      </div>
+
+      <h1 class="hero-title">'ዳ Dani Coffee</h1>
+      <p class="hero-tagline">Rooftop Garden · Live Music · Specialty Brews</p>
+
+      <div class="hero-chips">
+        <span class="hero-chip">mekelle</span>
+        <span class="hero-chip">4.9 ★</span>
+        <span class="hero-chip">Open Now</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="tel:+251982206247" class="btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          Reserve a Table
+        </a>
+        <a href="#menu" class="btn-outline">View Menu</a>
+      </div>
+    </div>
+
+    <!-- Live music badge -->
+    <div class="live-badge" aria-label="Live music tonight">
+      <span class="live-dot"></span> Live Tonight
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════
+       AMBIANCE STRIP
+  ══════════════════════════════════════════ -->
+  <div class="ambiance-strip">
+    <span>Specialty Coffee</span>
+    <span class="strip-dot">✦</span>
+    <span>Live Jazz</span>
+    <span class="strip-dot">✦</span>
+    <span>Rooftop Garden</span>
+    <span class="strip-dot">✦</span>
+    <span>Fine Drinks</span>
+    <span class="strip-dot">✦</span>
+    <span>Every Evening</span>
+    <span class="strip-dot">✦</span>
+    <span>Specialty Coffee</span>
+    <span class="strip-dot">✦</span>
+    <span>Live Jazz</span>
+    <span class="strip-dot">✦</span>
+    <span>Rooftop Garden</span>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       BEST SELLERS
+  ══════════════════════════════════════════ -->
+  <section class="featured-section" id="featured">
+    <div class="section-head">
+      <h2 class="section-title">Chef's Picks</h2>
+      <p class="section-sub">Our most loved creations this season</p>
+    </div>
+    <div class="featured-scroll" id="featuredScroll">
+      <!-- JS -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       STICKY CATEGORY NAV
+  ══════════════════════════════════════════ -->
+  <nav class="cat-nav" id="catNav" role="tablist" aria-label="Menu categories">
+    <button class="cat-btn active" data-category="all"      role="tab" aria-selected="true">All</button>
+    <button class="cat-btn"        data-category="coffee"   role="tab" aria-selected="false">☕ Coffee</button>
+    <button class="cat-btn"        data-category="food"     role="tab" aria-selected="false">🍽 Food</button>
+    <button class="cat-btn"        data-category="drinks"   role="tab" aria-selected="false">🥤 Drinks</button>
+    <button class="cat-btn"        data-category="desserts" role="tab" aria-selected="false">🍰 Desserts</button>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       MENU
+  ══════════════════════════════════════════ -->
+  <main class="menu-section" id="menu">
+    <div class="menu-grid" id="menuGrid" role="list">
+      <!-- JS -->
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       THIN DIVIDER
+  ══════════════════════════════════════════ -->
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════
+       EXPERIENCE SECTION
+  ══════════════════════════════════════════ -->
+  <section class="experience-section">
+    <div class="exp-inner">
+      <div class="exp-card">
+        <div class="exp-icon-svg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/></svg>
+        </div>
+        <h3 class="exp-title">Live Jazz</h3>
+        <p class="exp-desc">Every Thursday – Saturday evening. World-class musicians in our rooftop setting.</p>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon-svg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline stroke-linecap="round" stroke-linejoin="round" points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3 class="exp-title">Garden Terrace</h3>
+        <p class="exp-desc">Dine with panoramic city views under a canopy of lush hanging vines and open sky.</p>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon-svg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" d="M18 8h1a4 4 0 010 8h-1"/><path stroke-linecap="round" stroke-linejoin="round" d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4" stroke-linecap="round"/><line x1="10" y1="1" x2="10" y2="4" stroke-linecap="round"/><line x1="14" y1="1" x2="14" y2="4" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="exp-title">Specialty Brews</h3>
+        <p class="exp-desc">Ethiopian single-origin beans, freshly roasted and crafted by our expert baristas daily.</p>
+      </div>
+    </div>
+  </section>
+
+ 
+<!-- LOCATION SECTION -->
+<section class="location-section" id="location">
+
+    <div class="section-head light">
+        <h2 class="section-title">Find Us</h2>
+        <p class="section-sub">
+            Come enjoy the rooftop atmosphere
+        </p>
+    </div>
+
+     <div class="location-map-container">
+        <a
+            id="locationMapLink"
+            class="location-map-button"
+            href="https://www.google.com/maps?q=13.48743,39.47186"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            📍 View Our Location on Google Maps
+
+        </a>
+    </div>
+
+    <div class="loc-details">
+
+        <div class="loc-info-row">
+            <span class="loc-icon">📍</span>
+            <span>Kebele 17, Mekelle, Tigray, Ethiopia</span>
+        </div>
+
+        <div class="loc-info-row">
+            <span class="loc-icon">🕐</span>
+            <span>Daily · 8:00 AM – 11:00 PM</span>
+        </div>
+
+        <div class="loc-info-row">
+            <span class="loc-icon">📞</span>
+            <a href="tel:+251982206247" class="loc-link">
+                +251 982 206 247
+            </a>
+        </div>
+
+    </div>
+
+   
+
+</section>
+
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <span class="footer-note-icon" aria-hidden="true">♪</span>
+      'ዳ Dani Coffee
+    </div>
+    <p class="footer-tag">Rooftop Garden · Live Music · Specialty Brews</p>
+    <div class="footer-divider" aria-hidden="true">— ✦ —</div>
+    <p class="footer-copy">© 2026 'ዳ Dani Coffee · Mekelle, Ethiopia</p>
+    <p class="footer-credit">'ዳ Dani Coffee Digital Menu Experience</p>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       CART DRAWER
+  ══════════════════════════════════════════ -->
+  <div class="cart-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <div class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Your order" aria-hidden="true">
+    <div class="cart-handle"></div>
+    <div class="cart-header">
+      <div class="cart-header-left">
+        <span class="cart-header-icon" aria-hidden="true">☕</span>
+        <h3 class="cart-heading">Your Order</h3>
+      </div>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-val" id="cartTotal">ETB 0</span>
+      </div>
+      <button class="btn-whatsapp" id="btnWhatsapp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+        </svg>
+        Send Order via WhatsApp
+      </button>
+      <a href="tel:+251982206247" class="btn-call-order">📞 Call to Order</a>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       FLOATING BUTTON
+  ══════════════════════════════════════════ -->
+  <button class="fab" id="fab" aria-label="View your order" aria-hidden="true">
+    <span class="fab-icon" aria-hidden="true">☕</span>
+    <span class="fab-text">Order</span>
+    <span class="fab-badge" id="fabBadge">0</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
